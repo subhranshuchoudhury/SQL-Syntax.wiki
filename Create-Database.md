@@ -1,3 +1,3 @@
-# Create your new database ?
+# Create your new database:
 
-`create database {database_name};`
+Query: `create database {database_name};`
