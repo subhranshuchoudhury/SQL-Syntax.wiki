@@ -32,3 +32,9 @@
 * `select * or colname1,colname2,.. from table_name order by colname ASC,colname DESC;`
 * `select * or colname1,colname2,.. from table_name order by colname;`
 * `select * or colname1,colname2,.. from table_name order by colname,colname2;`
+
+### 6. insert into:
+
+* `insert into table_name(col_name,col_name,..) values("string_value",int_value,..,value);`
+* `insert into table_name values(value1,value2,value3,...);`
+
