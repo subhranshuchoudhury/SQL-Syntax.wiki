@@ -1,1 +1,1 @@
-hii
+**Click on `Pages` to navigate.**
