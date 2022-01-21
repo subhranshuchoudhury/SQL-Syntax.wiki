@@ -49,3 +49,9 @@
 * `update table_name set col_name=value;`
 * NOTE: overwrite all the previous values.
 
+### 9. delete statement:
+
+* `delete from table_name where {condition};`
+* `delete from table_name;`
+* NOTE: Delete entire data of the table.
+
