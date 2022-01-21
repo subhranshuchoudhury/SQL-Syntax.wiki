@@ -1,9 +1,9 @@
-### select syntax:
+### 1. select syntax:
 
 * `select * from {table_name};`
 * `select col1,col2,.. from {tablename};`
 
-### select distinct statement:
+### 2. select distinct statement:
 
 * `select distinct col1,col2.. from {table_name};`
 * `select count(distinct col_name) from {table_name};`
