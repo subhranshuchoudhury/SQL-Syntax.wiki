@@ -1,4 +1,4 @@
-![sql logo](https://cloudblogs.microsoft.com/uploads/prod/sites/32/2020/05/SQL.png)
+![sql logo](https://1.bp.blogspot.com/-mNAYu8OwYOw/W82aXiapHYI/AAAAAAAAGkc/I3wcIO43zSs8n08jOmLSrOBLS6AJXsnEgCLcBGAs/s1600/InsistentSardonicAppaloosa-size_restricted.gif)
 
 **Welcome to the sql wiki!**
 
