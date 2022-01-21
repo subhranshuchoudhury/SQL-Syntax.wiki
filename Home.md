@@ -1,8 +1,10 @@
 **Welcome to the sql wiki!**
 
+### Sql Tree Diagram:-
+
 ![sql diagram tree](https://static.javatpoint.com/dbms/images/dbms-sql-command.png)
 
-### 1. Important syntax: 
+### Important syntax:-
 
 * SELECT - extracts data from a database
 * UPDATE - updates data in a database
