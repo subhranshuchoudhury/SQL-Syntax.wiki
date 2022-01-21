@@ -17,6 +17,7 @@
 * NOTE: where clause used in select, delete, update etc. statements.
 * NOTE: used symobl are <,>,=,>=,<=,<> or ! (not equal),BETWEEN,LIKE,IN.
 
+
 ### 4. sql AND, OR, NOT:
 
 * `select * or colname1,colname2.. from table_name where condition AND condition AND condition..;`
@@ -24,3 +25,10 @@
 * `select * or colname1,colname2.. from table_name where NOT condition;`
 * `select * or colname1,colname2.. from table_name where condition AND (condition OR condition);`
 * `select * or colname1,colname2.. from table_name where NOT condition AND NOT condition;`
+
+### 5. order by:
+
+`select * or colname1,colname2,.. from table_name order by colname ASC or DESC;`
+`select * or colname1,colname2,.. from table_name order by colname ASC,colname DESC;`
+`select * or colname1,colname2,.. from table_name order by colname;`
+`select * or colname1,colname2,.. from table_name order by colname,colname2;`
