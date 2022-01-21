@@ -9,7 +9,7 @@
 * `select count(distinct col_name) from {table_name};`
 * `select Count(*) AS distinctelement from(select distinct col_name from table_name);`
 
-### 3. where clasue:
+### 3. where clause:
 
 * `select col_name,col_name2 from table_name where {condition};`
 * `select * from table_name where {condition};`
