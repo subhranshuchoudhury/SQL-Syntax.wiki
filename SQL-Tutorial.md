@@ -38,3 +38,8 @@
 * `insert into table_name(col_name,col_name,..) values("string_value",int_value,..,value);`
 * `insert into table_name values(value1,value2,value3,...);`
 
+### 7. sql IS NULL & IS NOT NULL:
+
+`select * from table_name where col_name IS NULL;`
+`select * or col_name,.. from table_name where col_name IS NOT NULL;`
+
