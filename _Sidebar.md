@@ -1,5 +1,5 @@
 ![down arrow gif](https://i2.wp.com/www.thethingaboutgreece.com/wp-content/uploads/2020/10/Down-Arrow-gif.gif?fit=319%2C338&ssl=1)
-* Click to go:
+* `Click to go:`
 * [**DDL Commands**](https://github.com/subhranshuchoudhury/SQL/wiki/SQL-Database)
 * [**DML Commands**](https://github.com/subhranshuchoudhury/SQL/wiki/SQL-Syntax)
 * **Click on `Pages` to navigate.**
