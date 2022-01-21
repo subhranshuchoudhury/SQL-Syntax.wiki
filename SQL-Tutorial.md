@@ -40,6 +40,6 @@
 
 ### 7. sql IS NULL & IS NOT NULL:
 
-`select * from table_name where col_name IS NULL;`
-`select * or col_name,.. from table_name where col_name IS NOT NULL;`
+* `select * from table_name where col_name IS NULL;`
+* `select * or col_name,.. from table_name where col_name IS NOT NULL;`
 
