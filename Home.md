@@ -1,3 +1,5 @@
+![sql logo](https://cloudblogs.microsoft.com/uploads/prod/sites/32/2020/05/SQL.png)
+
 **Welcome to the sql wiki!**
 
 ### Sql Tree Diagram:-
@@ -18,6 +20,6 @@
 * CREATE INDEX - creates an index (search key)
 * DROP INDEX - deletes an index
 
-![sql logo](https://cloudblogs.microsoft.com/uploads/prod/sites/32/2020/05/SQL.png)
+
 
 
