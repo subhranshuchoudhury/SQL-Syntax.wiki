@@ -16,3 +16,11 @@
 * NOTE: single or double quote in text values and no quote in numeric values.
 * NOTE: where clause used in select, delete, update etc. statements.
 * NOTE: used symobl are <,>,=,>=,<=,<> or ! (not equal),BETWEEN,LIKE,IN.
+
+### 4. sql AND, OR, NOT:
+
+* `select * or colname1,colname2.. from table_name where condition AND condition AND condition..;`
+* `select * or colname1,colname2.. from table_name where condition OR condition OR condition..;`
+* `select * or colname1,colname2.. from table_name where NOT condition;`
+* `select * or colname1,colname2.. from table_name where condition AND (condition OR condition);`
+* `select * or colname1,colname2.. from table_name where NOT condition AND NOT condition;`
