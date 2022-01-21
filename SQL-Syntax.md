@@ -46,6 +46,6 @@
 ### 8. update statement:
 
 * `update table_name set col_name=value1,col_name2=value2,.. where col_name=value;`
-* `update table_name set col_name=value`
+* `update table_name set col_name=value;`
 * NOTE: overwrite all the previous values.
 
