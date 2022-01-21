@@ -28,7 +28,7 @@
 
 ### 5. order by:
 
-`select * or colname1,colname2,.. from table_name order by colname ASC or DESC;`
-`select * or colname1,colname2,.. from table_name order by colname ASC,colname DESC;`
-`select * or colname1,colname2,.. from table_name order by colname;`
-`select * or colname1,colname2,.. from table_name order by colname,colname2;`
+* `select * or colname1,colname2,.. from table_name order by colname ASC or DESC;`
+* `select * or colname1,colname2,.. from table_name order by colname ASC,colname DESC;`
+* `select * or colname1,colname2,.. from table_name order by colname;`
+* `select * or colname1,colname2,.. from table_name order by colname,colname2;`
