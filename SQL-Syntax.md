@@ -43,3 +43,6 @@
 * `select * from table_name where col_name IS NULL;`
 * `select * or col_name,.. from table_name where col_name IS NOT NULL;`
 
+### 8. update statement:
+`update table_name set col_name=value1,col_name2=value2,.. where col_name=value;`
+
