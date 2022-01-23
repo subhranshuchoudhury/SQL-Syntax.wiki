@@ -1,2 +1,2 @@
-@ created by subhranshu choudhury
-![loading gif](https://miro.medium.com/max/1400/1*CsJ05WEGfunYMLGfsT2sXA.gif)
+![loading gif](https://i.pinimg.com/originals/1c/04/26/1c042685bf912df0c3f878678a651316.gif)
+**_@ created by subhranshu choudhury_**
