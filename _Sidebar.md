@@ -1,6 +1,6 @@
 ![down arrow gif](https://i2.wp.com/www.thethingaboutgreece.com/wp-content/uploads/2020/10/Down-Arrow-gif.gif?fit=319%2C338&ssl=1)
 * `Click below: ⬇️`
-* [**DDL Commands**](https://github.com/subhranshuchoudhury/SQL/wiki/SQL-Database)
+* [**DDL Commands**](https://github.com/subhranshuchoudhury/SQL-Syntax/wiki/%5BDDL%5D-SQL-Database)
 * [**DML Commands**](https://github.com/subhranshuchoudhury/SQL-Syntax/wiki/%5BDML%5D-SQL-Syntax)
 * **Click on `Pages` to navigate.**
 * **NOTES:** [SQL PDF NOTE ](https://www.halvorsen.blog/documents/tutorials/resources/Structured%20Query%20Language.pdf)
