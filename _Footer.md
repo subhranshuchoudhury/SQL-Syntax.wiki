@@ -1,3 +1,2 @@
-![loading gif](https://cdn.dribbble.com/users/1363659/screenshots/3285428/done800x600.gif)
-
-**_@ created by subhranshu choudhury_**
+![done gif](https://raw.githubusercontent.com/subhranshuchoudhury/SQL-Syntax/main/ezgif-3-271b04a5df.gif)
+[About me!](https://subhranshuchoudhury.w3spaces.com/)
