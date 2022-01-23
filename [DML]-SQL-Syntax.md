@@ -84,8 +84,8 @@
 * WHERE CustomerName LIKE 'a__%'	Finds any values that start with "a" and are at least 3 characters in length
 * WHERE ContactName LIKE 'a%o'	Finds any values that start with "a" and ends with "o"
 
-* `select col_name,.. from table_name where col_name LIKE 'expression';`
-* `select col_name,.. from table_name where col_name NOT LIKE 'expression';`
+* `select col_name,.. from table_name where col_name LIKE '{expression}';`
+* `select col_name,.. from table_name where col_name NOT LIKE '{expression}';`
 
 ### 14. wildcard characters: (mysql)
 
