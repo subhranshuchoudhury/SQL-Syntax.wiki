@@ -61,4 +61,12 @@
 * mysql (limit): `select * or colname(s) from table_name order by colname ASC | DESC LIMIT {number};`
 * oracle (fetch): `SELECT column_name(s) FROM table_name ORDER BY column_name(s) FETCH FIRST number ROWS ONLY;`
 
+### 11. min() and max():
+
+* `select min(col_name) from table_name where {condition};`
+* `select max(col_name) from table_name where {condition};`
+* `select min(col_name) AS min_column from table_name;`
+
+
+
 
