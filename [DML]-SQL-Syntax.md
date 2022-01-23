@@ -67,6 +67,9 @@
 * `select max(col_name) from table_name where {condition};`
 * `select min(col_name) AS min_column from table_name;`
 
+### 12. count(), avg(), sum():
 
-
+* count: `select count(col_name) from table_name where {condition};`
+* average: `select avg(col_name) from table_name where {condition};` //only for numeric column.
+* sum: `select sum(col_name) from table_name where {condition};` //numeric column.
 
