@@ -85,5 +85,6 @@
 * WHERE ContactName LIKE 'a%o'	Finds any values that start with "a" and ends with "o"
 
 * `select col_name,.. from table_name where col_name LIKE 'expression';`
+* `select col_name,.. from table_name where col_name NOT LIKE 'expression';`
 
 
