@@ -87,7 +87,9 @@
 * `select col_name,.. from table_name where col_name LIKE 'expression';`
 * `select col_name,.. from table_name where col_name NOT LIKE 'expression';`
 
-### 14. wildcard characters:
+### 14. wildcard characters: (mysql)
 
 ![wildcard characters png](https://cdn.educba.com/academy/wp-content/uploads/2019/10/a.png)
+
+* `select * or col_name,.. from table_name where col_name LIKE '{expressions}';`
 
