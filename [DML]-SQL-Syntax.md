@@ -93,3 +93,8 @@
 
 * `select * or col_name,.. from table_name where col_name LIKE '{expressions}';`
 
+### 15. in operator:
+
+* `select * from table_name where col_name IN (values, values2..,'values',..);`
+* `select * from table_name wgere col_name IN (select col_name from table_name);`
+
