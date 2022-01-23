@@ -57,8 +57,8 @@
 
 ### 10. select top:
 
-mysql (limit): `select colname,.. or * from table_name where {condition} LIMIT {number};`
-mysql (limit): `select * or colname(s) from table_name order by colname ASC | DESC LIMIT {number};`
-oracle (fetch): `SELECT column_name(s) FROM table_name ORDER BY column_name(s) FETCH FIRST number ROWS ONLY;`
+* mysql (limit): `select colname,.. or * from table_name where {condition} LIMIT {number};`
+* mysql (limit): `select * or colname(s) from table_name order by colname ASC | DESC LIMIT {number};`
+* oracle (fetch): `SELECT column_name(s) FROM table_name ORDER BY column_name(s) FETCH FIRST number ROWS ONLY;`
 
 
