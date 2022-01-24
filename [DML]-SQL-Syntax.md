@@ -107,5 +107,8 @@
 
 ### 17. sql aliases:
 
-``
+`select col_name as new_col_name from table_name;`
+`select col_name as new_col_name,col_name2 as new_col_name2 from table_name;`
+`select col_name,concat(col_name,',',col_name...) as new_colname from table_name;`
+
 
