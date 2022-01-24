@@ -105,3 +105,7 @@
 * `select * from table_name where col_name between value1 and value2 and IN (value1,value2..);`
 * NOTE: Can be use NOT BETWEEN and NOT IN.
 
+### 17. sql aliases:
+
+``
+
