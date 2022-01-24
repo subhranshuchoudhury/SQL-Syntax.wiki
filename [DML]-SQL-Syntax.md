@@ -98,3 +98,10 @@
 * `select * from table_name where col_name IN (values, values2..,'values',..);`
 * `select * from table_name wgere col_name IN (select col_name from table_name);`
 
+### 16. between operator:
+
+* `select * from table_name where col_name between value1 and value2;`
+* `select col_name,. from table_name where col_name between value1 and value2 order by ASC|DESC;`
+* `select * from table_name where col_name between value1 and value2 and IN (value1,value2..);`
+* NOTE: Can be use NOT BETWEEN and NOT IN.
+
