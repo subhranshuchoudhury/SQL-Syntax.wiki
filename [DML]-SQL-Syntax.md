@@ -112,4 +112,13 @@
 * `select col_name,concat(col_name,',',col_name...) as new_colname from table_name;`
 * `select class.name,class2.name from class,class2 where {condition}` //here class and class2 are different tables and name is their column.
 
+### 18. sql join:
+
+* (INNER) JOIN: Returns records that have matching values in both tables
+* LEFT (OUTER) JOIN: Returns all records from the left table, and the matched records from the right table
+* RIGHT (OUTER) JOIN: Returns all records from the right table, and the matched records from the left table
+* FULL (OUTER) JOIN: Returns all records when there is a match in either left or right table
+
+
+
 
