@@ -121,6 +121,10 @@
 
 * syntax: `select col_name(s) from table1 {join_type} JOIN table2 ON table1.col_name=table2.col_name ORDER BY col_name ASC|DESC;`
 
+### 19. self join:
+
+* `select col_name(s) from table1,table2 where {condition} Order By col_name asc|desc;`
+
 
 
 
