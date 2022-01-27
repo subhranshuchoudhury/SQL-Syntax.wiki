@@ -125,6 +125,11 @@
 
 * `select col_name(s) from table1,table2 where {condition} Order By col_name asc|desc;`
 
+### 20. sql union:
+
+* union - returns no duplicate / union all - returns also duplicates.
+* `select col_name(s) from table_1 where {condition}  union / union all select col_name(s) from table_2 where {condition};`
+
 
 
 
