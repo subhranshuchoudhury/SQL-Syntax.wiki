@@ -130,6 +130,11 @@
 * union - returns no duplicate / union all - returns also duplicates.
 * `select col_name(s) from table_1 where {condition}  union / union all select col_name(s) from table_2 where {condition};`
 
+### 21. group by:
+
+* in group by these functions are often used: COUNT(), MAX(), MIN(), SUM(), AVG().
+* `select col_name(s) from table_name where {condition} GROUP BY col_name ORDER BY col_name ASC|DESC;`
+
 
 
 
