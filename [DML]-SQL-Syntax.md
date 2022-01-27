@@ -135,6 +135,11 @@
 * in group by these functions are often used: COUNT(), MAX(), MIN(), SUM(), AVG().
 * `select col_name(s) from table_name where {condition} GROUP BY col_name ORDER BY col_name ASC|DESC;`
 
+### 22. having clause:
+
+* where clause can not be used with aggregate functions. so we use having clause instead of where clause.
+* `SELECT column_name(s) FROM table_name WHERE condition GROUP BY column_name(s) HAVING condition ORDER BY column_name(s);` 
+
 
 
 
